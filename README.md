@@ -4,6 +4,12 @@
 
 Which product categories generate the most gross profit, and how much can the business afford to spend acquiring a new customer? This dashboard explores both questions using 10,000 cleaned order lines from a simulated retailer in 2025. All amounts are in USD.
 
+## Dashboard preview
+
+| Sales overview | Monthly trends | First-order contribution |
+| :---: | :---: | :---: |
+| [![Net sales, gross profit, margin and average order value](overview.jpg)](https://parv-retail-revenue-analysis.streamlit.app/) | [![Monthly net sales and gross profit for 2025](monthly.jpg)](https://parv-retail-revenue-analysis.streamlit.app/) | [![Discount and acquisition cost sliders showing $17.54 contribution](contribution.jpg)](https://parv-retail-revenue-analysis.streamlit.app/) |
+
 ## Full-year performance
 
 | Net sales | Gross profit | Gross margin | Average order value |
